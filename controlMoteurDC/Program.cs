@@ -1,4 +1,4 @@
-namespace XIAOTemperature
+namespace controlMoteurDC
 {
     internal static class Program
     {

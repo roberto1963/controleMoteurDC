@@ -4,7 +4,7 @@ using System.Windows.Forms.DataVisualization.Charting;
 using static System.Net.Mime.MediaTypeNames;
 using static System.Windows.Forms.LinkLabel;
 
-namespace XIAOTemperature
+namespace controlMoteurDC
 {
     public partial class Form1 : Form
     {

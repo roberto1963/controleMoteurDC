@@ -1,4 +1,4 @@
-﻿namespace XIAOTemperature
+﻿namespace controlMoteurDC
 {
     partial class Form1
     {
